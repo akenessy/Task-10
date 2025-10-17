@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интернет-магазин</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Магазин товаров</h1>
+    <form id="add-product-form">
+      <input type="text" id="product-name" placeholder="Название товара" required>
+      <input type="number" id="product-price" placeholder="Цена" required>
+      <textarea id="product-description" placeholder="Описание" required></textarea>
+      <select id="product-category" required>
+        <option value="" disabled selected>Выберите категорию</option>
+      </select>
+      <button type="submit">Добавить товар</button>
+    </form>
+  </header>
+  <main>
+    <div id="filters">
+      <select id="category-filter">
+        <option value="">Все категории</option>
+      </select>
+    </div>
+    <div id="products-container"></div>
+    <button id="load-more" style="display: none;">Загрузить еще</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
